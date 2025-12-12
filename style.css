@@ -1,0 +1,73 @@
+
+.calendar-grid {
+    display: grid;
+    
+    grid-template-columns: repeat(7, 1fr);
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.day-header {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 2px solid #333;
+}
+
+.date-box {
+    border: 1px solid #ccc;
+    height: 80px;
+    padding: 5px; 
+    font-size: 16px;
+    text-align: left; 
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+}
+
+.date-box.empty {
+   
+    background-color: #f4f4f4;
+    cursor: default;
+}
+
+
+.date-box.completed::after {
+    content: '\2713';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    color: green;
+}
+
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 20px auto 10px auto;
+    padding: 0 15px;
+}
+
+#month-year-display {
+    font-size: 1.8em;
+    margin: 0;
+    font-weight: 300;
+}
+
+#prev-month-btn, #next-month-btn {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    padding: 10px;
+    color: #333;
+    transition: color 0.2s;
+}
+
+#prev-month-btn:hover, #next-month-btn:hover {
+    color: green;
+}
